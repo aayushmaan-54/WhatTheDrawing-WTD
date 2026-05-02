@@ -1,20 +1,21 @@
 {
-  "name": "what-the-drawing",
-  "version": "1.0.0",
-  "description": "A fun multiplayer drawing and guessing game! Challenge friends, test your creativity, and guess words in real-time. Inspired by Skribbl.io, this game provides an interactive and engaging experience for players of all ages.",
-  "main": "index.js",
+  "name": "wtd",
+  "private": true,
+  "license": "MIT",
   "scripts": {
-    "client": "cd client && npm run dev",
-    "server": "cd server && npm run dev",
-    "start": "concurrently \"npm run client\" \"npm run server\"",
-    "i-client": "cd client && npm install",
-    "i-server": "cd server && npm install"
-  },
-  "keywords": [],
-  "author": "",
-  "license": "ISC",
-  "type": "commonjs",
-  "devDependencies": {
-    "concurrently": "^9.1.2"
+    "docker:dev": "docker compose --profile dev up --build",
+    "docker:client:dev": "docker compose --profile dev up --build client-dev",
+    "docker:client:dev:sh": "docker compose exec client-dev sh",
+    "docker:server:dev": "docker compose --profile dev up --build server-dev",
+    "docker:server:dev:sh": "docker compose exec server-dev sh",
+    "docker:dev:down": "docker compose --profile dev down --remove-orphans",
+    "docker:dev:clean": "docker compose --profile dev down --rmi all",
+    "docker:prod": "docker compose --profile prod up --build",
+    "docker:client:prod": "docker compose --profile prod up --build client-prod",
+    "docker:client:prod:sh": "docker compose exec client-prod sh",
+    "docker:server:prod": "docker compose --profile prod up --build server-prod",
+    "docker:server:prod:sh": "docker compose exec server-prod sh",
+    "docker:prod:down": "docker compose --profile prod down --remove-orphans",
+    "docker:prod:clean": "docker compose --profile prod down --rmi all"
   }
 }

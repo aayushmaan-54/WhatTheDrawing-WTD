@@ -1,0 +1,5 @@
+- React.js + Vite
+- Tailwind CSS
+- TypeScript
+- valibot
+- clsx & tailwind-merge

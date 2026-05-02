@@ -1,0 +1,9 @@
+- clerk
+- compression, cookie-parser, cors, dotenv, express-rate-limit, helmet, hpp, 
+- drizzle-orm, drizzle-kit
+- express
+- ms
+- pino, pino-http
+- valibot
+- tsx & typescript
+- ioredis, rate-limit-redis 
