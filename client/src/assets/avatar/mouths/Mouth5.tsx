@@ -1,7 +1,6 @@
 export const Mouth5 = () => {
   return (
-    <svg key="mouth-5" width="150" height="150" viewBox="0 0 150 150" fill="none" xmlns="http://www.w3.org/2000/svg">
-      <rect width="150" height="150" fill="none" />
+    <>
       <g clipPath="url(#clip0_4_365)">
         <path d="M43.2064 98.4342C53.987 98.4342 64.6397 97.7478 75.4692 97.7478C85.6277 97.7478 95.5128 98.4342 105.673 98.4342" stroke="#3c3c3c" strokeWidth="7" strokeLinecap="round" />
         <path d="M56.2488 99.1207C60.1294 103.486 54.0081 110.79 61.8929 110.79C64.7743 110.79 70.035 112.077 70.7023 109.074C71.285 106.452 71.3971 103.74 72.0371 101.18" stroke="#3c3c3c" strokeWidth="7" strokeLinecap="round" />
@@ -16,6 +15,6 @@ export const Mouth5 = () => {
           <rect width="122" height="119" fill="white" transform="translate(14 31)" />
         </clipPath>
       </defs>
-    </svg>
+    </>
   );
 };

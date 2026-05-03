@@ -52,5 +52,5 @@ export * from "./mouths/Mouth23";
 export * from "./mouths/Mouth24";
 export * from "./mouths/Mouth25";
 
-// Face & Body
-export * from "./face";
+// Avatar
+export * from "./avatar";

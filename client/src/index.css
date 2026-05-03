@@ -1,1 +1,70 @@
+@import url("https://fonts.googleapis.com/css2?family=Londrina+Shadow&display=swap");
 @import "tailwindcss";
+
+@theme {
+  --color-paper: #f5f0e8;
+  --color-ink: #2c2c2c;
+  --color-ink-light: #5c5c5c;
+  --color-ink-faint: #9c9c9c;
+  --color-accent: #e63946;
+  --color-accent-hover: #c1121f;
+
+  --font-doodle: cursive;
+  --font-londrina-shadow: "Londrina Shadow", sans-serif;
+}
+
+.doodle-border-lg {
+  border-style: solid;
+  border-width: 10px;
+  border-image: url(/big-border.svg) 10;
+}
+
+.doodle-border-sm {
+  border-style: solid;
+  border-width: 10px;
+  border-image: url(/border.svg) 10;
+}
+
+@layer components {
+  ::selection {
+    background-color: var(--color-accent);
+    color: var(--color-paper);
+  }
+
+  .doodle-input {
+    border-style: solid;
+    border-width: 10px;
+    border-image: url(/border.svg) 10;
+    @apply p-1;
+
+    &:focus {
+      outline-offset: -8px;
+      outline: 2px dashed #3c3c3c;
+    }
+
+    &::placeholder {
+      @apply text-ink-faint;
+    }
+  }
+
+  .doodle-hr {
+    border-style: solid;
+    border-width: 0 3px 6px;
+    border-image: url(/hr.svg) 0 3 6;
+  }
+
+  .doodle-btn-primary {
+    @apply cursor-pointer bg-ink text-paper border-2 border-solid border-ink py-1 font-semibold;
+    border-radius: 255px 15px 225px / 15px 225px 15px 255px;
+  }
+
+  .doodle-btn-secondary {
+    @apply cursor-pointer border-2 border-dashed border-ink py-1 font-semibold;
+    border-radius: 255px 15px 225px / 15px 225px 15px 255px;
+  }
+
+  .doodle-btn-primary:hover,
+  .doodle-btn-secondary:hover {
+    box-shadow: 2px 8px 4px -6px #0000004d;
+  }
+}

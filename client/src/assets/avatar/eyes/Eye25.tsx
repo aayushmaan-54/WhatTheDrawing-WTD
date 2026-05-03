@@ -1,7 +1,6 @@
 export const Eye25 = () => {
   return (
-    <svg key="eye-25" width="150" height="150" viewBox="0 0 150 150" fill="none" xmlns="http://www.w3.org/2000/svg">
-      <rect width="150" height="150" fill="none" />
+    <>
       <g clipPath="url(#clip0_15_2)">
         <path d="M42.6294 60.0678C51.1031 60.0678 59.5593 59.8325 68.0343 59.8325" stroke="#3c3c3c" strokeWidth="7" strokeLinecap="round" />
         <path d="M43.5703 61.244C43.5703 63.5323 43.4891 65.8124 43.8578 68.0657C44.1781 70.023 44.9817 71.9118 44.9817 73.8942C44.9817 74.3661 45.1211 76.9891 45.5045 77.0044C51.373 77.2392 57.2981 77.2397 63.1729 77.2397C65.5639 77.2397 67.9978 77.3724 70.3867 77.2397C72.1444 77.142 71.3276 73.6014 71.3276 72.3782C71.3276 69.9002 70.6219 67.4654 70.6219 65.0077C70.6219 63.7991 70.6789 62.6482 70.3867 61.4792" stroke="#3c3c3c" strokeWidth="7" strokeLinecap="round" />
@@ -14,6 +13,6 @@ export const Eye25 = () => {
           <rect width="122" height="119" fill="white" transform="translate(14 31)" />
         </clipPath>
       </defs>
-    </svg>
+    </>
   );
 };
